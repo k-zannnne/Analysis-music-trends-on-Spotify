@@ -26,8 +26,8 @@ spotify-trend-analysis/
 │   ├── 01_data_cleaning.ipynb # Làm sạch, xử lý dữ liệu & Feature Engineering
 │   └── 02_eda_analysis.ipynb # Phân tích khám phá dữ liệu (EDA) & Trực quan hóa
 ├── dashboards/
-│   ├── spotify_dashboard.pbix# File Dashboard Power BI
-│   └── screenshots/          # Ảnh chụp giao diện các trang Dashboard
+│   ├── spotify_dashboard.pbix# Ảnh dashboard từ code python
+│   └── screenshots/          # Ảnh giao diện từ code python
 ├── .gitignore                # Khai báo loại bỏ file rác, venv, checkpoint
 ├── requirements.txt          # Danh sách các thư viện Python sử dụng trong dự án
 └── README.md                 # Giới thiệu dự án
