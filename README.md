@@ -50,7 +50,6 @@ python dashboards/build_dashboard.py --genres pop k-pop edm # chỉ một số t
 python dashboards/build_dashboard.py --show                 # mở cửa sổ xem trực tiếp
 ```
 
-Hoặc mở `notebooks/03_dashboard.ipynb` và chạy lần lượt từng cell.
 
 **Trang 1 – Tổng quan & Độ phổ biến:** thẻ KPI (số bài hát, nghệ sĩ, thể loại, popularity TB, thời lượng TB, % bài phổ biến cao), phân bố popularity, top 10 thể loại và nghệ sĩ, popularity theo nhóm thời lượng, explicit vs non-explicit, tỷ trọng nhóm độ phổ biến.
 
